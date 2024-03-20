@@ -2,8 +2,8 @@ Welcome to the Swift wiki!
 
 Developers  Swift :
 
--Leonidas Villamil
--Luis Felipe Dussán 
+- Leonidas Villamil
+- Luis Felipe Dussán 
 - Juan Rodriguez 
 
 
