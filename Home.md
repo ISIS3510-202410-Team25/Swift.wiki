@@ -7,4 +7,4 @@ Developers  Swift :
 - Juan Rodriguez 
 
 
-# SPRINT 2 
+[SPRINT 2](https://github.com/ISIS3510-202410-Team24/Swift/wiki/SPRINT-2)
